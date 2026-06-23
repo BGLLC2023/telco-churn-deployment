@@ -1,0 +1,9 @@
+fastapi
+pydantic
+alembic
+sqlalchemy
+docker
+aiosqlite
+joblib
+pandas
+scikit-learn
